@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ruff_cache/
+data/
+.env
+*.log
+*.sqlite*
+node_modules/
+scratch/
+release/
+tmp/
+.env.*
+!.env.example
+*.key
+*.secret
+credentials*.json

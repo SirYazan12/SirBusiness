@@ -1,0 +1,574 @@
+#workspace:has([data-tool="simulate"]) {
+  grid-template-columns: minmax(0, 1fr);
+}
+#workspace:has([data-tool="simulate"]) .projection svg {
+  max-height: 130px;
+}
+@media (min-width: 950px) {
+  #workspace [data-tool="simulate"] .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+#workspace:has([data-tool="simulate"]) table {
+  font-size: 12px;
+}
+#workspace:has([data-tool="simulate"]) :is(td, th) {
+  padding: 9px 6px;
+}
+#workspace .stack {
+  min-width: 0;
+}
+.reportReview {
+  display: grid;
+  gap: 16px;
+}
+.reportReview .projection {
+  margin: 0;
+}
+.reportReview .projection svg {
+  max-height: 130px;
+}
+.lesson {
+  border-bottom: 1px solid var(--line);
+  padding: 7px 0;
+}
+.lesson output {
+  color: var(--green);
+}
+@media print {
+  .reportReview {
+    break-before: page;
+    gap: 10px;
+  }
+  .reportReview .projection svg {
+    height: 130px;
+  }
+  .reportReview h2 {
+    margin: 0;
+  }
+  .panel {
+    box-shadow: none !important;
+  }
+  #root .reportReview .panel {
+    padding: 14px;
+  }
+  #root .reportReview .line {
+    padding: 4px 0;
+  }
+}
+.projection {
+  margin: 15px 0;
+  padding: 14px;
+  background: var(--wash);
+  border-radius: 12px;
+}
+.projection svg {
+  display: block;
+  width: 100%;
+  max-height: 180px;
+}
+.signal {
+  padding-block: 10px;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.65;
+}
+.signal .link,
+.chat .link {
+  display: inline-flex;
+  margin-inline-end: 10px;
+}
+.wide {
+  grid-column: 1/-1;
+  margin: 12px 0 0;
+}
+.overview > .between,
+.chartTools,
+.filters,
+.panel > .between,
+.panel .line {
+  flex-wrap: wrap;
+}
+.chartTools {
+  gap: 4px;
+}
+.chartTools select {
+  max-width: 150px;
+}
+@media (max-width: 580px) {
+  .chartTools {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .chartTools select {
+    max-width: 52%;
+    font-size: 12px;
+    padding: 8px;
+  }
+  .chartTools select:first-child {
+    max-width: 46%;
+  }
+}
+@media print {
+  .signal {
+    font-size: 11px;
+  }
+  .signal button {
+    display: none !important;
+  }
+  #workspace:has([data-tool="simulate"]) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #workspace:has([data-tool="simulate"]) .projection svg {
+    max-height: 130px;
+  }
+  @media (min-width: 950px) {
+    #workspace [data-tool="simulate"] .grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  #workspace:has([data-tool="simulate"]) table {
+    font-size: 12px;
+  }
+  #workspace:has([data-tool="simulate"]) :is(td, th) {
+    padding: 9px 6px;
+  }
+  #workspace .stack {
+    min-width: 0;
+  }
+  .reportReview {
+    display: grid;
+    gap: 16px;
+  }
+  .reportReview .projection {
+    margin: 0;
+  }
+  .reportReview .projection svg {
+    max-height: 130px;
+  }
+  .lesson {
+    border-bottom: 1px solid var(--line);
+    padding: 7px 0;
+  }
+  .lesson output {
+    color: var(--green);
+  }
+  @media print {
+    .reportReview {
+      break-before: page;
+      gap: 10px;
+    }
+    .reportReview .projection svg {
+      height: 130px;
+    }
+    .reportReview h2 {
+      margin: 0;
+    }
+    .panel {
+      box-shadow: none !important;
+    }
+    #root .reportReview .panel {
+      padding: 14px;
+    }
+    #root .reportReview .line {
+      padding: 4px 0;
+    }
+  }
+  .projection {
+    break-inside: avoid;
+  }
+}
+.sage .facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 9px 0;
+}
+.sage .facts > div {
+  background: var(--wash);
+  border-radius: 12px;
+  padding: 10px 14px;
+  flex: 1 1 140px;
+  min-width: 0;
+}
+.facts strong,
+.facts small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.facts strong small {
+  display: inline;
+}
+.facts strong {
+  font-size: 17px;
+  font-variant-numeric: tabular-nums;
+}
+.sage .answer {
+  border-radius: 6px 16px 16px 6px;
+  background: var(--bg);
+  overflow-wrap: anywhere;
+}
+.sage .answer .advice {
+  padding: 10px 0;
+  color: var(--green);
+}
+.sage .fileScope {
+  background: var(--wash);
+  padding: 9px 12px;
+  margin-top: 12px;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+.sage .live {
+  opacity: 0.8;
+  padding: 10px;
+  overflow-wrap: anywhere;
+}
+.sage .chat {
+  overscroll-behavior: contain;
+}
+.sage .row.prompts {
+  contain: inline-size;
+  width: 100%;
+  min-width: 0;
+  flex-wrap: nowrap;
+  overflow: auto;
+  padding-block: 5px;
+  scrollbar-width: thin;
+}
+.sage .prompts button {
+  flex-shrink: 0;
+}
+.sage .prompts button:disabled {
+  opacity: 0.55;
+}
+@media (max-width: 580px) {
+  .sage .facts > div {
+    flex: 1 1 112px;
+    padding: 7px;
+  }
+  .sage .facts strong {
+    font-size: 15px;
+  }
+  .sage .prompts {
+    max-height: 82px;
+  }
+  .sage .answer {
+    font-size: 14px;
+  }
+}
+.sage {
+  width: 100%;
+  max-width: 980px;
+  margin: auto;
+}
+.sage .row,
+.sage .line,
+dialog .line {
+  flex-wrap: wrap;
+}
+.sage .chat {
+  max-height: clamp(350px, calc(100dvh - 410px), 65vh);
+  scrollbar-gutter: stable;
+}
+.sage .chat > b {
+  width: fit-content;
+  max-width: 92%;
+  margin-inline-start: auto;
+  white-space: pre-wrap;
+}
+.sage .answer {
+  padding: 12px 18px;
+  border-inline-start: 3px solid var(--accent);
+  line-height: 1.7;
+  animation: appear 0.26s ease-out;
+}
+.answer .line {
+  padding-block: 7px;
+}
+.sage > small,
+.sage .answer > small {
+  display: block;
+  color: var(--muted);
+  margin-block: 5px;
+}
+.hello {
+  text-align: center;
+  margin: clamp(14px, 4vh, 60px) auto;
+  max-width: 530px;
+}
+.hello .orb {
+  width: 78px;
+  animation: breathe 3s ease-in-out infinite alternate;
+}
+.pulse {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  background: var(--wash);
+}
+.pulse .orb {
+  width: 36px;
+}
+.pulse.working {
+  animation: breathe 0.55s alternate infinite;
+}
+.pulse.failed {
+  background: var(--redbg);
+}
+.pulse.done {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.pulse.offline {
+  filter: grayscale(1);
+}
+.prompts button {
+  font-size: 13px;
+  padding: 9px 13px;
+  border-radius: 24px;
+}
+.sage #ask {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 10px;
+  margin-block: 10px;
+}
+.sage #ask:focus-within {
+  border-color: var(--green);
+}
+#ask textarea {
+  border: 0;
+  outline: 0;
+}
+.sage summary,
+details summary {
+  cursor: pointer;
+  color: var(--green);
+  font-weight: 600;
+  padding-block: 9px;
+}
+#extract pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 35vh;
+  overflow: auto;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+@media screen {
+  .card strong {
+    overflow: visible;
+    overflow-wrap: anywhere;
+    font-variant-numeric: tabular-nums;
+  }
+  .line bdi {
+    overflow-wrap: anywhere;
+  }
+  .panel {
+    min-width: 0;
+  }
+  .panel h2 {
+    line-height: 1.45;
+  }
+  #content {
+    animation: appear 0.2s ease-out;
+  }
+  html[lang="ar"] body {
+    line-height: 1.7;
+  }
+  html[lang="ar"] :is(h1, h2, h3, .nav, .card) {
+    letter-spacing: normal;
+  }
+  button:focus-visible,
+  a:focus-visible,
+  summary:focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: 3px;
+  }
+  button:active {
+    transform: scale(0.98);
+  }
+}
+@media (max-width: 620px) {
+  .hello .orb {
+    width: 55px;
+  }
+  .sage .answer {
+    padding: 7px 10px;
+  }
+  .prompts {
+    gap: 5px;
+  }
+  .prompts button {
+    font-size: 12px;
+  }
+  .sage .chat {
+    max-height: 52vh;
+  }
+  .sage > small,
+  .sage .answer > small {
+    line-height: 1.55;
+  }
+}
+.sage .timegrid {
+  max-width: 100%;
+  overflow: auto;
+  margin-block: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+}
+.timegrid table {
+  font-size: 13px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.timegrid th,
+.timegrid td {
+  padding: 8px;
+  text-align: start;
+}
+.timegrid meter {
+  display: block;
+  width: 100%;
+  height: 7px;
+  accent-color: var(--green);
+}
+.sage .notice {
+  border-inline-start: 3px solid var(--accent);
+  padding-inline: 10px;
+  color: var(--muted);
+}
+.sage .answer ol {
+  padding-inline-start: 1.5em;
+}
+.sage .answer li {
+  padding-block: 5px;
+}
+.sage .chat {
+  overscroll-behavior: auto;
+  scroll-padding: 10px;
+}
+.sage .chat > b,
+.sage .live {
+  scroll-margin-top: 75px;
+}
+.sage .answer {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.sage .answer .line strong {
+  max-width: 100%;
+}
+.privacy .row {
+  flex-wrap: wrap;
+}
+@media (max-width: 620px) {
+  .sage .chat {
+    max-height: none;
+    overflow: visible;
+  }
+  .sage .row.prompts {
+    margin-block: 10px;
+  }
+  .sage #ask {
+    padding: 6px;
+  }
+  .sage .answer details {
+    max-width: 100%;
+  }
+}
+
+.sage .takeaway {
+  font-size: 1.06rem;
+  line-height: 1.8;
+  text-wrap: pretty;
+  margin-block: 8px 14px;
+}
+.sage .answer .evidence {
+  border-block-start: 1px solid var(--line);
+  padding-block: 10px;
+  margin-block: 8px;
+}
+.sage .evidence > summary {
+  color: var(--green);
+  font-weight: 600;
+  cursor: pointer;
+}
+.sage .answer .advice {
+  padding: 0 14px;
+  border-inline-start: 2px solid var(--accent);
+  color: inherit;
+}
+.sage .advice p {
+  margin-block: 10px;
+}
+.sage [role="status"] {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+}
+.sage [role="status"]::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--green);
+}
+.sage .answer > small {
+  display: block;
+}
+.sage summary:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+@media (max-width: 620px) {
+  .sage .answer {
+    padding: 10px 12px;
+  }
+  .sage .takeaway {
+    font-size: 1rem;
+  }
+  .sage .fileScope {
+    flex-wrap: wrap;
+  }
+}
+
+.sage .milestones,
+.sage .planning {
+  border-inline-start: 3px solid var(--accent);
+  padding-inline-start: 14px;
+  margin-block: 16px;
+}
+.sage .milestones ol {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(132px, 1fr));
+  list-style: none;
+  gap: 8px;
+  padding: 0;
+}
+.sage .milestones li {
+  display: grid;
+  gap: 4px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px;
+}
+.sage .milestones strong {
+  font-variant-numeric: tabular-nums;
+}
+.sage .timegrid {
+  overflow-x: auto;
+  max-height: none;
+}
+.sage .answer > small:last-child {
+  font-size: 0.78rem;
+  line-height: 1.55;
+  margin-block-start: 12px;
+}

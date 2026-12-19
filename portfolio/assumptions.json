@@ -1,0 +1,42 @@
+{
+  "common": {
+    "months": 24,
+    "opening": 0,
+    "proMonthly": 29.99,
+    "proAnnual": 299.99,
+    "businessMonthly": 79.99,
+    "businessAnnual": 799.99,
+    "annual": 0.25,
+    "business": 0.15,
+    "leadGrowth": 0.02,
+    "marketing": 900,
+    "hosting": 250,
+    "fixedSupport": 500,
+    "variableSupport": 2,
+    "fees": 0.03,
+    "tax": 0
+  },
+  "cases": {
+    "downside": {
+      "leads": 250,
+      "activate": 0.25,
+      "convert": 0.06,
+      "churn": 0.09,
+      "ai": 8
+    },
+    "base": {
+      "leads": 500,
+      "activate": 0.35,
+      "convert": 0.12,
+      "churn": 0.05,
+      "ai": 4
+    },
+    "upside": {
+      "leads": 750,
+      "activate": 0.45,
+      "convert": 0.18,
+      "churn": 0.03,
+      "ai": 2
+    }
+  }
+}

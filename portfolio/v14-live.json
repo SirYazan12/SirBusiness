@@ -1,0 +1,43 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "requests": [
+    {
+      "operation": "selection",
+      "http": 200,
+      "modelConfirmed": true,
+      "promptTokens": 878,
+      "stop": true,
+      "ms": 1074
+    },
+    {
+      "operation": "narrative",
+      "http": 200,
+      "modelConfirmed": true,
+      "promptTokens": 663,
+      "stop": true,
+      "ms": 1259
+    }
+  ],
+  "edge": {
+    "stages": [
+      "routing",
+      "facts",
+      "final"
+    ],
+    "provider": "gemini",
+    "adviceProvider": "gemini",
+    "tools": [
+      "profit",
+      "compare"
+    ],
+    "profit": 3305700,
+    "profitDelta": 578800,
+    "ms": 2397,
+    "advice": "راجع سجل المبيعات وفواتير الموردين بشكل منفصل لتقييم تأثيرهما على القرار المالي.",
+    "interpretation": "تحسن صافي العائد مقارنة بالمدة السابقة يعكس توازن العوائد والمصروفات بشكل عام.",
+    "tradeoff": "يبقى هناك غموض حول تأثير التغيرات المستمرة في فواتير المبيعات وتكاليف الموردين على الهامش.",
+    "narrativeVisible": true,
+    "providerVisible": true,
+    "fallback": null
+  }
+}
